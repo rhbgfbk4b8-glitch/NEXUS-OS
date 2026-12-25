@@ -1,0 +1,14 @@
+# Build artifacts and generated disk images
+build/
+output/
+*.obj
+*.o
+*.img
+*.qcow2
+*.esp.img
+
+# Python / OS / Editor
+__pycache__/
+*.pyc
+.DS_Store
+*.swp
